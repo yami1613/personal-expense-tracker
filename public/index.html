@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Expense Tracker</h1>
+            <p>Manage your money, track your expenses.</p>
+        </header>
+
+        <section class="summary">
+            <h2>Total Expenses</h2>
+            <h1 id="totalAmount">₹0.00</h1>
+        </section>
+
+        <section class="expense-form">
+            <h2>Add New Expense</h2>
+
+            <form id="expenseForm">
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Expense title"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Amount (₹)"
+                    min="0.01"
+                    step="0.01"
+                    required
+                >
+
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="Food">Food</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Travel">Travel</option>
+                    <option value="Education">Education</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <button type="submit">Add Expense</button>
+            </form>
+        </section>
+
+        <section class="expense-list">
+            <h2>Recent Expenses</h2>
+            <div id="expenseList"></div>
+        </section>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
